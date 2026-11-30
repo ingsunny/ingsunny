@@ -1,7 +1,9 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1E2E,100:656BF7&height=100&section=header" width="100%" />
 
 <div align="left">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=35&pause=1000&color=656BF7&center=false&vCenter=true&random=false&width=750&height=50&lines=Software+Engineer;Full+Stack+Developer;Backend+%26+API+Engineer;Mobile+App+Developer;DevOps+Enthusiast;Building+Toosio.com+%F0%9F%9A%80" alt="Typing SVG" /></a>
+<div align="left">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=35&pause=1000&color=656BF7&center=false&vCenter=true&random=false&width=750&height=50&lines=Software+Engineer;Full+Stack+Developer;Backend+%26+API+Engineer;React+Native+Developer;Docker+%26+Linux+Infra;MarTech+%26+Growth+Engineer;Building+Toosio.com+%F0%9F%9A%80" alt="Typing SVG" /></a>
+</div>
 </div>
 
 ## 👻 A little about me...
